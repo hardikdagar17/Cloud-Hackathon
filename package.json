@@ -1,0 +1,1 @@
+{"name":"cloudwise","private":true,"type":"module","scripts":{"dev":"next dev","build":"next build","start":"next start","test":"node test.js"},"dependencies":{"next":"^15","react":"^19","react-dom":"^19","@neondatabase/serverless":"^1"}}
